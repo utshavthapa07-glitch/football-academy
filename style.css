@@ -1,0 +1,39 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    background-color: #0b6623; /* dark green football vibe */
+    color: white;
+}
+
+header {
+    background: black;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    margin: 10px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+section {
+    padding: 30px;
+    text-align: center;
+}
+
+button {
+    padding: 10px;
+    background: yellow;
+    border: none;
+    cursor: pointer;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    nav {
+        display: flex;
+        flex-direction: column;
+    }
+}
